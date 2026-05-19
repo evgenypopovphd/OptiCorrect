@@ -1,3 +1,4 @@
+# Фрагмент исходного кода программы OptiCorrect
 import cv2
 import numpy as np
  
